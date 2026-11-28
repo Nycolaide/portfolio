@@ -1,6 +1,6 @@
 {
-	"name": "my-app",
-	"version": "0.0.1",
+	"name": "nycolaide.dev",
+	"version": "4.0.0",
 	"private": true,
 	"type": "module",
 	"imports": {
@@ -30,6 +30,7 @@
 		"globals": "^17.14.0",
 		"prettier": "^3.10.1",
 		"prettier-plugin-svelte": "^4.1.1",
+		"sass-embedded": "^1.108.2",
 		"svelte": "^5.57.3",
 		"svelte-check": "^4.7.8",
 		"typescript": "^6.0.3",

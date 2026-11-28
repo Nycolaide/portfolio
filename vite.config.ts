@@ -1,12 +1,14 @@
 import { enhancedImages } from '@sveltejs/enhanced-img';
 import adapter from '@sveltejs/adapter-node';
 import { sveltekit } from '@sveltejs/kit/vite';
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
 	plugins: [
 		enhancedImages(),
 		sveltekit({
+			preprocess: vitePreprocess(),
 			compilerOptions: {
 				// Force runes mode for the project, except for libraries. Can be removed in svelte 6.
 				runes: ({ filename }) =>
